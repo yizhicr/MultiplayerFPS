@@ -1,0 +1,60 @@
+# Unity generated / regenerable
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+/[Aa]ssets/[Ss]treamingAssets/aa.meta
+/[Aa]ssets/[Ss]treamingAssets/aa/*
+
+# Built player (regenerate from the Unity project)
+/run/
+
+# Visual Studio / Rider / VS Code solution + project files
+*.csproj
+*.unityproj
+*.sln
+*.slnx
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+.vs/
+.idea/
+.vscode/
+.consulo/
+ExportedObj/
+*.pidb.meta
+*.pdb.meta
+*.mdb.meta
+
+# Unity crash / build reports
+sysinfo.txt
+crashlytics-build.properties
+mono_crash.*.json
+*.apk
+*.aab
+*.unitypackage
+*.app
+
+# Gradle
+.gradle/
+
+# OS junk
+.DS_Store
+.DS_Store?
+._*
+Thumbs.db
+ehthumbs.db
+Desktop.ini

@@ -1,0 +1,34 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8563511a18e24d0419241374706653d3, type: 3}
+  m_Name: PistolData
+  m_EditorClassIdentifier: Assembly-CSharp::WeaponData
+  displayName: Pistol
+  modelPrefab: {fileID: 504258441424310508, guid: 227fb50af769f224bae46a89079b5dc0, type: 3}
+  damage: 26
+  fireRate: 4.5
+  pellets: 1
+  spread: 0.6
+  range: 150
+  automatic: 0
+  recoilUp: 1.9
+  recoilSide: 0.5
+  recoilKick: 0.025
+  recoilRecovery: 9
+  magazineSize: 12
+  reloadTime: 1.4
+  shootClip: {fileID: 8300000, guid: cdad76a37197b3349b3b738a160ad6d6, type: 3}
+  reloadClip: {fileID: 8300000, guid: f4addb35894460744b30512a056ad98a, type: 3}
+  emptyClip: {fileID: 0}
+  localPosition: {x: 0.24, y: -0.22, z: 0.52}
+  localEuler: {x: 0, y: 0, z: 0}
+  modelScale: 0.8

@@ -1,0 +1,34 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8563511a18e24d0419241374706653d3, type: 3}
+  m_Name: RifleData
+  m_EditorClassIdentifier: Assembly-CSharp::WeaponData
+  displayName: AK Rifle
+  modelPrefab: {fileID: 6028786643657706845, guid: cfed821d282c4d548b83a0226c4662e3, type: 3}
+  damage: 22
+  fireRate: 10
+  pellets: 1
+  spread: 0.8
+  range: 150
+  automatic: 1
+  recoilUp: 1.15
+  recoilSide: 0.42
+  recoilKick: 0.025
+  recoilRecovery: 9
+  magazineSize: 30
+  reloadTime: 1.9
+  shootClip: {fileID: 8300000, guid: 15bb7274e146ce14c8222d9b0c24db5f, type: 3}
+  reloadClip: {fileID: 8300000, guid: 82373088f612cbf47af88167070fa83c, type: 3}
+  emptyClip: {fileID: 0}
+  localPosition: {x: 0.26, y: -0.24, z: 0.6}
+  localEuler: {x: 0, y: 0, z: 0}
+  modelScale: 0.75
